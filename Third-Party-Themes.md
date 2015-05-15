@@ -3,9 +3,13 @@ Share your custom CRT themes here for others to try.
 ## Format:
 ```
 ### Theme Name
+
 *Description*
+
 By Author
+
 Code:
+
 `json
 `
 ```
@@ -44,11 +48,14 @@ Code:
 }
 ```
 
-### Clean but mean
+### Clean
+
 *A theme focused on optimizing readability for a daily use but still keeping all the fun.*
+
 By [@josuahdemangeon](http://github.com/josuahdemangeon)
 
 Code:
+
 ```json
 {
   "ambientLight": 0,

@@ -52,7 +52,7 @@ Code:
 
 *A theme focused on optimizing readability for a daily use but still keeping all the fun.*
 
-By [@biotician](http://github.com/biotician)
+By [@sshbio](http://github.com/sshbio)
 
 Code:
 

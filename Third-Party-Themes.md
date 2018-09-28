@@ -158,7 +158,7 @@ Code:
 
 ### Apple II Blue Text
 
-*A cool usable Apple II style terminal with blue text that is not too bright, not too overpowering, and just right ^_^
+*A cool usable Apple II style terminal with blue text that is not too bright, not too overpowering, and just right ^_^*
 
 By [@sbanya](https://github.com/sbanya/)
 

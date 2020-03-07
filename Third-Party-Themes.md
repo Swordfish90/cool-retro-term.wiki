@@ -275,7 +275,7 @@ Code:
 ```json
 {
   "backgroundColor": "#36209b",
-  "fontColor": "#ffffff",
+  "fontColor": "#7664d9",
   "flickering": 0.2,
   "horizontalSync": 0,
   "staticNoise": 0.0955,

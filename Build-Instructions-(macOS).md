@@ -22,7 +22,7 @@ Let's clone and build the project:
 git clone --recursive https://github.com/Swordfish90/cool-retro-term.git
 cd cool-retro-term
 
-# Build the proejct
+# Build the project
 qmake -config release
 make -j8
 

@@ -47,8 +47,9 @@ Code:
   "windowOpacity": 1,
   "fontName": "System: Nimbus Mono PS",
   "fontWidth": 1,
-  "margin": 0.5
-  "name": "The Matrix has you..."
+  "margin": 0.5,
+  "name": "The Matrix has you...",
+  "version": 2
 }
 ```
 

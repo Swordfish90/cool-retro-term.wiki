@@ -423,6 +423,8 @@ Code:
 
 Ported from the original & credits to [sdras/night-owl-vscode-theme](https://github.com/sdras/night-owl-vscode-theme) theme.
 
+[Screenshot](https://camo.githubusercontent.com/dba3181b32d711a20bcc69dc9510fe1e0bd179bf084d06c1fc289dc854a2a203/68747470733a2f2f692e696d6775722e636f6d2f68717056304d4c2e6a706567)
+
 ```json
 {
   "backgroundColor": "#011627",

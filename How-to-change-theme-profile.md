@@ -1,1 +1,1 @@
-idk
+Open the terminal and right-click inside.

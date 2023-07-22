@@ -1,6 +1,10 @@
 # Build Instructions (macOS)
 
-Let's build it from source on macOS.
+We can [install using homebrew](https://formulae.brew.sh/cask/cool-retro-term) like so,
+```
+brew install --cask cool-retro-term
+```
+or we can build it from source:
 
 ## Dependencies
 

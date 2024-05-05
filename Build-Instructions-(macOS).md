@@ -1,8 +1,12 @@
 # Build Instructions (macOS)
 
-We can [install using homebrew](https://formulae.brew.sh/cask/cool-retro-term) like so,
+We can [install using Homebrew](https://formulae.brew.sh/cask/cool-retro-term):
 ```
 brew install --cask cool-retro-term
+```
+or [install using MacPorts](https://ports.macports.org/port/cool-retro-term/details/):
+```
+sudo port install cool-retro-term
 ```
 or we can build it from source:
 

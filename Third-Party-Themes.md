@@ -471,10 +471,10 @@ Code:
   "staticNoise": 0.0955,
   "chromaColor": 1,
   "saturationColor": 0.4983,
-  "screenCurvature": 0,
+  "screenCurvature": 0.3,
   "glowingLine": 0.1476,
   "burnIn": 0.0955,
-  "bloom": 0.5017,
+  "bloom": 0.1483,
   "rasterization": 0,
   "jitter": 0.099,
   "rbgShift": 0,
@@ -487,7 +487,7 @@ Code:
   "margin": 0.1,
   "blinkingCursor": false,
   "frameMargin": 0,
-  "version": 2,
-  "name": "Terminator Vision"
+  "name": "Terminator Vision",
+  "version": 2
 }
 ```

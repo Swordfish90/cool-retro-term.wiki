@@ -481,7 +481,7 @@ Code:
   "brightness": 0.5014,
   "contrast": 0.85,
   "ambientLight": 0,
-  "windowOpacity": 1,
+  "windowOpacity": 0.7261,
   "fontName": "PRO_FONT",
   "fontWidth": 1,
   "margin": 0.1,
